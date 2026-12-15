@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R. Asvatha | Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0f0f0f;color:#fff;line-height:1.6}
+header{padding:20px 8%;display:flex;justify-content:space-between;align-items:center;background:#000;position:sticky;top:0}
+header h2{color:#ff2d2d}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-weight:600}
+nav a:hover{color:#ff2d2d}
+.hero{padding:80px 8%;display:flex;flex-wrap:wrap;align-items:center;gap:40px}
+.hero-text{flex:1;min-width:280px}
+.hero-text h1{font-size:48px;line-height:1.1}
+.hero-text h1 span{color:#ff2d2d}
+.hero-text p{margin:20px 0;color:#ccc}
+.btn{display:inline-block;background:#ff2d2d;color:#fff;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:700}
+.btn2{background:transparent;border:2px solid #ff2d2d;margin-left:10px}
+section{padding:60px 8%}
+h2.title{font-size:32px;margin-bottom:30px}
+h2.title span{color:#ff2d2d}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#1a1a1a;padding:25px;border-radius:15px;border:1px solid #333}
+.card h3{margin-bottom:10px;color:#ff2d2d}
+.skill{margin-bottom:15px}
+.bar{background:#333;height:10px;border-radius:10px;overflow:hidden}
+.fill{height:100%;background:#ff2d2d}
+footer{text-align:center;padding:30px;background:#000;color:#888}
+input,textarea{width:100%;padding:12px;margin-bottom:15px;border-radius:8px;border:none;background:#1a1a1a;color:#fff}
+@media(max-width:600px){.hero-text h1{font-size:34px} nav a{margin-left:10px;font-size:14px}}
+</style>
+</head>
+<body>
+<header><h2>ASVATHA.</h2><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
+<div class="hero"><div class="hero-text"><p>Hello, I'm</p><h1>R. ASVATHA<br><span>Full Stack Developer</span></h1><p>Virtual Intern in Full Stack Development at Vinix Technologies. Passionate about building responsive, modern and user-friendly websites.</p><a href="#projects" class="btn">View My Work</a><a href="#contact" class="btn btn2">Contact Me</a></div></div>
+<section id="about"><h2 class="title">About <span>Me</span></h2><p>I am a motivated learner and aspiring Full Stack Developer. I have participated in a Robotics Workshop at Nehru Institute of Technology in association with Techfest, IIT Bombay, and in Bastille Day 2025 Digital Poster Competition by KCLAS in partnership with IFI & IATF. I love learning new technologies, design and French culture.</p></section>
+<section id="skills"><h2 class="title">My <span>Skills</span></h2><div class="grid"><div class="card"><h3>Frontend</h3><p>HTML, CSS, JavaScript, Responsive Design</p><div class="skill"><p>HTML/CSS - 90%</p><div class="bar"><div class="fill" style="width:90%"></div></div></div><div class="skill"><p>JavaScript - 75%</p><div class="bar"><div class="fill" style="width:75%"></div></div></div></div><div class="card"><h3>Backend & Tools</h3><p>Python, Database Basics, GitHub, UI Principles</p><div class="skill"><p>Python - 80%</p><div class="bar"><div class="fill" style="width:80%"></div></div></div><div class="skill"><p>GitHub - 85%</p><div class="bar"><div class="fill" style="width:85%"></div></div></div></div><div class="card"><h3>Other Skills</h3><p>Robotics, Digital Poster Design, French, Communication</p></div></div></section>
+<section id="projects"><h2 class="title">My <span>Projects</span></h2><div class="grid"><div class="card"><h3>Personal Portfolio Website</h3><p>Responsive portfolio built with HTML, CSS & JS. Modern aesthetics and clean UI.</p><p><b>Tech:</b> HTML, CSS, JavaScript</p></div><div class="card"><h3>Robotics Workshop Project</h3><p>Hands-on learning in Robotics and Innovation at Nehru Institute of Technology x Techfest, IIT Bombay.</p></div><div class="card"><h3>Bastille Day Digital Poster</h3><p>Creative digital poster blending French culture, design and storytelling for Bastille Day 2025.</p></div></div></section>
+<section id="contact"><h2 class="title">Contact <span>Me</span></h2><form onsubmit="sendMsg(event)"><input type="text" id="name" placeholder="Your Name" required><input type="email" placeholder="Your Email" required><textarea rows="4" placeholder="Your Message" required></textarea><button class="btn" type="submit">Send Message</button><p id="msg" style="margin-top:10px;color:#00ff88"></p></form></section>
+<footer><p>© 2026 R. Asvatha | Built for Vinix Technologies Internship</p></footer>
+<script>function sendMsg(e){e.preventDefault();document.getElementById('msg').innerText='Thank you '+document.getElementById('name').value+'! Your message has been sent successfully.';e.target.reset();}</script>
+</body>
+  </html>
